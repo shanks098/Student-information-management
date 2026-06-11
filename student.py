@@ -8,3 +8,4 @@ class Student:
         print(f"Name: {self.name}")
         print(f"roll_no: {self.roll_no}")
         print(f"Grade: {self.grade}")
+        print('=' * 40)

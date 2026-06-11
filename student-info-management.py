@@ -19,16 +19,22 @@ while True:
     print("5. Save Students")  
     print("6. Exit")
     choice = input("Enter your choice: ")
+    print('='*40)
     if choice == '1':
         op.add_student(students)
+        print('='*40)
     elif choice == '2':
         op.display_students(students)
+        print('='*40)
     elif choice == '3':
         op.search_student(students)
+        print('='*40)
     elif choice == '4':
         op.delete_student(students)
+        print('='*40)
     elif choice == '5':
         op.save_students(students)
+        print('='*40)
     elif choice == '6':
         break
     else:

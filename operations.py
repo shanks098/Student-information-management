@@ -6,7 +6,10 @@ def add_student(students):
         if student.roll_no == roll_no:
             print("Roll number already exists. Student not added.")
             return
-    grade = input("Enter student grade: ")
+    grade = float(input("Enter student grade in percentage of 100: "))
+    if not (0 <= grade <= 100):
+        print("Invalid grade. Grade should be between 0 and 100.")
+        return
     student = Student(name, roll_no, grade)
     students.append(student)
     print("Student added successfully!")
